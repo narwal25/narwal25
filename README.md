@@ -1,12 +1,20 @@
 # 👋 Hi, I'm Pardeep Narwal
 
-### Cloud Engineer | Site Reliability Engineer (SRE) | Kubernetes | OpenShift | OpenStack | DevOps
+### Cloud Engineer \| Site Reliability Engineer (SRE) \| Kubernetes \| OpenShift \| OpenStack \| DevOps
 
-I’m a Cloud & Site Reliability Engineer with **2.5+ years of experience** working with cloud infrastructure, production systems, Kubernetes platforms, automation, and observability.
+Cloud and Site Reliability Engineer with **3+ years of experience**
+supporting production cloud platforms, Kubernetes-based services,
+infrastructure automation, and observability. Experienced in Kubernetes
+and OpenShift environments, OpenStack-based infrastructure including
+RHOSO, Linux administration and networking, bare-metal and virtualized
+infrastructure, CI/CD and GitOps workflows, production incident
+response, and highly available database systems.
 
-I specialize in operating and troubleshooting production environments, managing Kubernetes and OpenShift platforms, automating infrastructure operations, and improving service reliability. My experience spans public cloud, private cloud, container orchestration, Linux systems, networking, storage, and database infrastructure.
+I focus on platform reliability, deployment operations, monitoring,
+troubleshooting, and continuous service improvement across enterprise
+environments.
 
----
+------------------------------------------------------------------------
 
 ## 🔗 Connect with Me
 
@@ -14,162 +22,243 @@ I specialize in operating and troubleshooting production environments, managing 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-narwal25-blue?logo=linkedin)](https://www.linkedin.com/in/narwal25)
 [![HackerRank](https://img.shields.io/badge/HackerRank-narwal25-green?logo=hackerrank)](https://www.hackerrank.com/profile/narwal25)
 
-📧 **Email:** ritiknarwal588@gmail.com  
+📧 **Email:** ritiknarwal588@gmail.com\
 📍 **Location:** Sonipat, Haryana, India
 
----
+------------------------------------------------------------------------
 
 ## 🚀 About Me
 
-- ☁️ Experienced in cloud infrastructure, production operations, and reliability engineering.
-- ☸️ Work with Kubernetes, OpenShift, container networking, cluster upgrades, and workload troubleshooting.
-- 🏗️ Experience with OpenStack, RHOSO (Red Hat OpenStack Services on OpenShift), and Ceph-based infrastructure.
-- ⚙️ Automate infrastructure operations using Bash, Python, Terraform, Ansible, Helm, and Argo CD.
-- 📊 Implement and troubleshoot monitoring and observability using Prometheus, Grafana, VictoriaMetrics, Alertmanager, and Loki.
-- 🐧 Strong foundation in Linux administration, networking, DNS, storage, and production troubleshooting.
-- 🗄️ Experience supporting PostgreSQL, Patroni, MongoDB, and database monitoring.
-- 🔍 Interested in incident management, root-cause analysis, high availability, and platform reliability.
+-   ☁️ Operate and troubleshoot production cloud platforms and
+    infrastructure.
+-   ☸️ Work with Kubernetes, OpenShift, provider/tenant clusters, CNI,
+    and cluster upgrades.
+-   🏗️ Support OpenStack-based infrastructure, including Red Hat
+    OpenStack Services on OpenShift (RHOSO).
+-   ⚙️ Automate infrastructure and operational workflows using Bash,
+    Python, Ansible, Terraform, and GitOps tools.
+-   📊 Build and maintain observability using VictoriaMetrics,
+    Prometheus-compatible components, Grafana, Alertmanager, and Loki.
+-   🐧 Support Linux systems, networking, bare-metal servers, and
+    virtualized infrastructure.
+-   🗄️ Maintain and troubleshoot PostgreSQL/Patroni and MongoDB
+    services, monitoring, migrations, and backup jobs.
+-   🔍 Investigate production incidents, perform root-cause analysis,
+    and improve platform reliability.
 
----
+------------------------------------------------------------------------
 
 ## 🧠 Technical Skills
 
 ### ☁️ Cloud & Infrastructure
-AWS, GCP, OpenStack, RHOSO, Terraform, Ansible, Vagrant
+
+AWS, GCP, OpenStack, RHOSO, cloud platform operations, bare-metal
+servers, virtual machines
 
 ### ☸️ Containers & Orchestration
-Kubernetes, OpenShift, Docker, Podman, GKE, Helm, CNI
+
+Kubernetes, OpenShift, Docker, provider/tenant clusters, CNI, Helm
 
 ### ⚙️ DevOps & Automation
-GitLab CI/CD, Argo CD, Jenkins, Bash, Python, Boto3, Infrastructure as Code
+
+Bash, Python, Ansible, Terraform, GitLab CI/CD, Argo CD, Jenkins, GitOps
+workflows
 
 ### 📊 Monitoring & Observability
-Prometheus, Grafana, VictoriaMetrics, Alertmanager, Loki, CloudWatch, PMM, EFK Stack, Blackbox Exporter
 
-### 🐧 Operating Systems & Networking
-Linux, Ubuntu, Arch Linux, RHEL, DNS, TCP/IP, SSL/TLS, Linux Networking, Cloudflare
+Prometheus, VictoriaMetrics, vmalert, Alertmanager, vmagent, Grafana,
+Loki, Blackbox Exporter, database exporters, CloudWatch
+
+### 🐧 Linux & Networking
+
+Linux administration, TCP/IP, DNS, routing, network connectivity
+troubleshooting, SSH, TLS/SSL, ingress and service networking
 
 ### 🗄️ Databases & Storage
-PostgreSQL, Patroni, MongoDB, MySQL, Ceph, Persistent Volumes, Database Monitoring
 
-### 🌐 Web & Application Technologies
-Nginx, Apache, Flask, React, Node.js, REST APIs
+PostgreSQL, Patroni, MongoDB, MySQL, Ceph, Cinder, persistent volumes,
+PVC troubleshooting, backup jobs
 
----
+### 🌐 Web & Infrastructure
+
+Nginx, Apache, load balancing, container registry, Cloudflare
+
+------------------------------------------------------------------------
 
 ## 💼 Professional Experience
 
-### Site Reliability Engineer — Coredge.io
-**December 2025 – Present**
+### Site Reliability Engineer --- Coredge.io
 
-- Support production Kubernetes and cloud platforms across Airtel CellStack and Airtel Public Cloud environments.
-- Perform Kubernetes cluster maintenance, upgrades, CNI upgrades, workload recovery, and production troubleshooting.
-- Contribute to OpenShift platform deployment and management, including RHOSO infrastructure.
-- Support OpenStack-based infrastructure, bare-metal environments, Ceph storage, and Linux networking.
-- Work with Helm and Argo CD for application deployment and release management.
-- Build and maintain observability using VictoriaMetrics, Prometheus-compatible monitoring components, Grafana, Alertmanager, and Loki.
-- Support highly available database infrastructure involving PostgreSQL, Patroni, and MongoDB.
-- Investigate production incidents involving cluster health, resource pressure, storage latency, networking, and database availability.
-- Automate operational tasks and support platform reliability improvements.
+**December 2025 -- Present \| Noida, Uttar Pradesh**
 
-**Key Project Environments:**
-- UHC Kenya — Cloud platform operations, monitoring, infrastructure services, and production troubleshooting.
-- Adani Connex — Production Kubernetes and CNI upgrades.
-- Airtel CellStack and Airtel Public Cloud — Kubernetes and cloud infrastructure operations.
+-   Operate and troubleshoot **20+ production Kubernetes clusters**
+    supporting cloud platforms including CellStack and Airtel Public
+    Cloud.
+-   Deploy and manage OpenShift environments and support
+    RHOSO/OpenStack-based infrastructure, Kubernetes services, and
+    platform operations.
+-   Perform Kubernetes and CNI upgrades, including production upgrades
+    for Adani Connex; upgraded a production cluster to Kubernetes 1.34
+    and CNI 3.30.5.
+-   Support UHC Kenya production releases and cloud services across
+    DC1/DC2, including provider-cluster automation,
+    Kubernetes-as-a-Service, DBaaS, LBaaS, and container registry
+    services.
+-   Deploy application and platform changes using Helm, Argo CD, and
+    automation scripts.
+-   Troubleshoot cluster creation, Git authentication, kubeconfig, time
+    synchronization, and networking issues.
+-   Develop and improve observability using VictoriaMetrics, vmalert,
+    Alertmanager, vmagent, Blackbox Exporter, Grafana, Loki, and
+    PostgreSQL/MongoDB exporters.
+-   Investigate production incidents involving etcd quorum loss,
+    worker-node failures, resource exhaustion, PVC saturation,
+    Ceph/Cinder storage latency, and database backup failures.
+-   Tune workload resource limits, resolve OOM/high-CPU issues, improve
+    alert routing, and extend monitoring coverage.
+-   Maintain and troubleshoot PostgreSQL/Patroni and MongoDB services,
+    including monitoring, migrations, backup jobs, and storage-related
+    issues.
+-   Automate Linux audit and rsyslog forwarding with Ansible playbooks
+    and support bare-metal, Linux networking, and infrastructure
+    troubleshooting.
 
-### IT Cloud Engineer — Webkul, Noida
-**July 2024 – September 2025**
+**Key Project Environments** - **UHC Kenya:** Production releases across
+DC1/DC2, provider-cluster automation, Kubernetes/DBaaS services,
+monitoring, and incident troubleshooting. - **Adani Connex:** Production
+Kubernetes upgrade to v1.34 and CNI upgrade to v3.30.5. - **Airtel
+CellStack & Airtel Public Cloud:** Production Kubernetes clusters and
+cloud-platform operations.
 
-- Managed Linux-based cloud infrastructure and supported LAMP/LEMP application environments.
-- Automated server configuration and operational tasks using Bash and configuration-management tools.
-- Worked with GitLab CI/CD pipelines and runners to support application delivery.
-- Supported Odoo SaaS environments, deployments, and database connectivity.
-- Troubleshot Linux, application, and infrastructure issues.
+### IT Cloud Engineer --- Webkul
 
-### Subject Matter Expert — Tutorpoint
-**November 2023 – June 2024 | Remote, Project-Based**
+**July 2024 -- September 2025 \| Noida, Uttar Pradesh**
 
-- Worked on cloud, DevOps, infrastructure automation, and CI/CD projects.
-- Designed a three-tier AWS architecture using VPCs, subnets, and load balancing.
-- Built Kubernetes-based application environments and worked with ConfigMaps and Secrets.
-- Developed application and database integrations using REST APIs and MongoDB.
+-   Managed **250+ Linux cloud machines** running LAMP and LEMP stacks
+    for production applications.
+-   Automated deployments and routine administration using Bash scripts
+    and configuration-management tools.
+-   Customized Odoo SaaS environments and maintained GitLab CI/CD
+    pipelines and GitLab Runners.
 
-### Summer Intern — LinuxWorld Informatics
-**June 2023 – August 2023**
+### Subject Matter Expert --- Tutorpoint
 
-- Built a custom Arch Linux package repository hosted on AWS S3.
-- Explored Linux administration, SSH networking, and multi-proxy routing.
+**November 2023 -- June 2024 \| Remote, Freelance / Project-Based**
 
----
+-   Delivered DevOps-focused project work involving AWS, Kubernetes,
+    Infrastructure as Code, and CI/CD pipelines.
+-   Designed three-tier AWS architectures and configured Kubernetes
+    resources including Ingress, ConfigMaps, and Secrets.
+-   Built production-style MERN applications with REST APIs and MongoDB.
 
-## 🚀 Featured Projects
+------------------------------------------------------------------------
 
-### 1. Wednesdays Wicked Adventure — MERN & Kubernetes
+## 🚀 Selected Projects
+
+### UHC Kenya Cloud Platform --- Production Operations
+
+-   Supported production releases across UHC DC1 and DC2, including
+    workflow, plugin, reconciler, LBaaS/HAProxy, DNSaaS, and ticketing
+    components.
+-   Worked on provider-cluster automation and Kubernetes/DBaaS services;
+    supported production provider-cluster setup and tenant onboarding.
+-   Improved monitoring and alerting using vmalert, Alertmanager,
+    vmagent, Blackbox Exporter, Grafana dashboards, and database
+    exporters.
+-   Investigated an etcd quorum outage associated with network/OpenStack
+    VM migration and supported service recovery and root-cause analysis.
+-   Troubleshot resource pressure, PVC saturation, backup jobs, NTP/time
+    skew, Ceph/Cinder-related latency, and provider-cluster creation
+    issues.
+
+### Adani Connex --- Kubernetes Platform Upgrade
+
+-   Completed a production Kubernetes upgrade to version 1.34 and CNI
+    upgrade to version 3.30.5.
+-   Supported cluster stability and platform operations during upgrade
+    and post-upgrade validation.
+
+### OpenShift, RHOSO & OpenStack --- Platform Deployment and Management
+
+-   Deployed and managed OpenShift environments and worked with Red Hat
+    OpenStack Services on OpenShift (RHOSO) and OpenStack-based
+    infrastructure.
+-   Supported Linux networking, bare-metal servers, virtualized
+    resources, and Kubernetes-based platform components.
+
+### Wednesdays Wicked Adventure --- MERN & Kubernetes
+
 **Technologies:** Docker, Kubernetes, GitLab CI/CD, AWS S3, CDN, MongoDB
 
-- Developed and containerized a three-tier MERN application.
-- Deployed application components using Kubernetes.
-- Implemented CI/CD workflows using GitLab CI/CD.
-- Hosted frontend assets using AWS S3 and a CDN.
+-   Developed and containerized a three-tier MERN application.
+-   Deployed application components using Kubernetes.
+-   Implemented CI/CD workflows using GitLab CI/CD.
+-   Hosted frontend assets using AWS S3 and a CDN.
 
-🔗 [Backend Repository](https://github.com/narwal25/WWA-backend)  
+🔗 [Backend Repository](https://github.com/narwal25/WWA-backend)\
 🔗 [Frontend Repository](https://github.com/narwal25/WWA-frontend)
 
-### 2. SaaS Kit — Odoo Setup Automation
+### SaaS Kit --- Odoo Setup Automation
+
 **Technologies:** Bash, Linux, Odoo, Automation
 
-- Developed a Bash-based automation solution for Odoo SaaS setup.
-- Reduced setup time from approximately **4 hours to under 40 minutes**.
-- Added non-interactive installation capabilities for automated workflows.
-- Supported remote database and server configuration.
+-   Built a Bash automation framework reducing Odoo SaaS setup time from
+    approximately **four hours to under 40 minutes**.
+-   Added non-interactive execution for CI/CD integration, remote-server
+    provisioning, and external database support.
+-   The open-source project was featured in a compilation of notable
+    Bash automation scripts.
 
 🔗 [SaaS Kit Repository](https://github.com/narwal25/saas-kit-odoo)
 
----
+------------------------------------------------------------------------
 
 ## 🎓 Education
 
-**Chandigarh University**  
-Master of Computer Applications (MCA) — Cloud Computing & DevOps  
-CGPA: 7.46
+**Chandigarh University, Chandigarh**\
+Master of Computer Applications (MCA) --- Cloud Computing & DevOps\
+**2021 -- 2023**
 
-**Kurukshetra University**  
-Bachelor of Computer Applications (BCA)  
-Percentage: 67.5%
+**Kurukshetra University, Kurukshetra**\
+Bachelor of Computer Applications (BCA)\
+**2018 -- 2021**
 
----
+------------------------------------------------------------------------
 
 ## 📜 Certifications & Training
 
-- AWS Compute Knowledge Badge
-- Linux System Administrator v9
-- Bash Shell Scripting Training
+-   Certified Kubernetes Administrator (CKA)
+-   Linux System Administrator v9
+-   AWS Compute Knowledge Badge
+-   Bash Shell Scripting Training
 
----
+------------------------------------------------------------------------
 
 ## 🏆 Achievements
 
-- Qualified the National Talent Search Examination (NTSE).
-- Achieved District Rank 1 in the Secondary Board Examination.
-- Developed Bash automation to significantly reduce Odoo SaaS setup time.
+-   Qualified the National Talent Search Examination (NTSE).
+-   Secured District Rank 1 in the Secondary Board Examination.
+-   Developed Bash automation that reduced Odoo SaaS setup time from
+    approximately four hours to under 40 minutes.
 
----
+------------------------------------------------------------------------
 
 ## 🎯 Areas of Interest
 
-- Site Reliability Engineering (SRE)
-- Cloud Infrastructure & Platform Engineering
-- Kubernetes & OpenShift
-- OpenStack & Private Cloud
-- Infrastructure as Code
-- Observability & Incident Management
-- Linux Systems & Networking
-- Automation & CI/CD
+-   Site Reliability Engineering (SRE)
+-   Cloud Infrastructure & Platform Engineering
+-   Kubernetes & OpenShift
+-   OpenStack & Private Cloud
+-   Infrastructure as Code
+-   Observability & Incident Management
+-   Linux Systems & Networking
+-   Automation & CI/CD
 
----
+------------------------------------------------------------------------
 
 ⭐ Thanks for visiting my profile!
 
-I'm always interested in cloud infrastructure, reliability engineering, Kubernetes, automation, and solving challenging production problems.
+I'm interested in cloud infrastructure, reliability engineering,
+Kubernetes, automation, and solving challenging production problems.
 
 Feel free to explore my repositories or connect with me!
