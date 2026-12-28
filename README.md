@@ -123,11 +123,13 @@ Nginx, Apache, load balancing, container registry, Cloudflare
     and support bare-metal, Linux networking, and infrastructure
     troubleshooting.
 
-**Key Project Environments** - **UHC Kenya:** Production releases across
+**Key Project Environments** 
+- **UHC Kenya:** Production releases across
 DC1/DC2, provider-cluster automation, Kubernetes/DBaaS services,
-monitoring, and incident troubleshooting. - **Adani Connex:** Production
-Kubernetes upgrade to v1.34 and CNI upgrade to v3.30.5. - **Airtel
-CellStack & Airtel Public Cloud:** Production Kubernetes clusters and
+monitoring, and incident troubleshooting.
+- **Adani Connex:** Production
+Kubernetes upgrade to v1.34 and CNI upgrade to v3.30.5.
+- **Airtel CellStack & Airtel Public Cloud:** Production Kubernetes clusters and
 cloud-platform operations.
 
 ### IT Cloud Engineer --- Webkul
